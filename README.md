@@ -1,7 +1,7 @@
 # 📊 Joseph Anyanwu - Data Science Portfolio
 
 ## 👋 About Me
-Data Professional with 6+ years of experience in SQL, Power BI, Python, and Snowflake, transitioning into Data Science. Passionate about leveraging machine learning, analytics, and visualization to solve real-world problems.
+Data Professional with 7+ years of experience in SQL, Power BI, Python, and Snowflake, transitioning into Analytical Engineering. Passionate about leveraging machine learning, engineering, analytics, and visualization to solve real-world problems.
 
 ---
 
