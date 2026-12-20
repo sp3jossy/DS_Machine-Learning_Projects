@@ -1,128 +1,126 @@
-# 📊 Joseph Anyanwu - Data Science Portfolio
+# Joseph Anyanwu | Data Science \& Machine Learning Portfolio
 
-## 👋 About Me
-Data Professional with 7+ years of experience in SQL, Power BI, Python, and Snowflake, transitioning into Analytical Engineering. Passionate about leveraging machine learning, engineering, analytics, and visualization to solve real-world problems.
+**Turning business questions into analytical insights and predictive models.**
 
----
+I'm an analytics and data professional with experience across **Power BI, SQL, data modeling, Python, and cloud data platforms**. This repository highlights personal data science projects spanning supervised learning, unsupervised learning, regression, classification, and statistical experimentation. My focus is on clear problem framing, reproducible analysis, transparent model evaluation, and communicating results in ways stakeholders can use.
 
-## 🚀 Featured Projects
+> \*\*Portfolio note:\*\* These are personal or learning projects using public or practice datasets. They demonstrate analytical methods and prototypes, not production deployments or work performed for the organizations represented by the datasets.
 
----
+## Project highlights
 
-### 🔹 1. Unsupervised Learning on Stock Market Data  
-## 🧪 Objective  
-Cluster stocks based on financial indicators to uncover patterns for better investment strategies.
+|Project|Business question|Methods|Reported result|
+|-|-|-|-|
+|[**Ames Housing Price Prediction**](#1-ames-housing-price-prediction-new)|Can housing features help estimate sale prices?|Regression, ensembles, preprocessing|**XGBoost:** R² 0.915, RMSE $24,423, MAE $15,676|
+|[Stock Market Segmentation](#2-stock-market-segmentation)|Can stocks be grouped by financial characteristics?|K-Means, hierarchical clustering|ARI 0.745; NMI 0.659|
+|[Visa Approval Prediction](#3-visa-approval-prediction)|Which attributes relate to visa approval outcomes?|Random Forest, Gradient Boosting|Identified influential application features|
+|[E-News A/B Testing](#4-e-news-landing-page-ab-test)|Did a new landing page improve subscriptions?|Two-proportion z-test, confidence intervals|p = 0.19; no statistically significant difference observed|
+|[Smartphone ReCell Pricing](#5-smartphone-recell-price-prediction)|What predicts used-phone resale prices?|OLS regression, diagnostics|R² 0.817|
+|[INN Hotels Cancellation Prediction](#6-inn-hotels-booking-cancellation-prediction)|Which reservations are likely to be canceled?|Logistic regression, feature selection|77.7% reported classification performance|
 
-### 🛠️ Tools & Technologies  
-Python (Pandas, Scikit-learn, Matplotlib, Seaborn)  
-Jupyter Notebook / HTML Export  
-Unsupervised Learning: K-Means, Hierarchical Clustering
+*Metrics above are quoted from the respective project write-ups, not standardized across datasets or tasks.*
 
-### 📈 Key Analysis  
-- Normalized stock features and applied dimensionality reduction.  
-- Performed clustering using K-Means and Hierarchical approaches.  
-- Evaluated clusters using Adjusted Rand Index (ARI) and Normalized Mutual Information (NMI).  
-- Visualized dendrograms and cluster groupings.
+## 
 
-### 🧠 Results  
-Segmented stocks into clusters with distinct growth and volatility profiles (ARI = 0.745, NMI = 0.659).  
-**[View Project](https://github.com/sp3jossy/Data-Science/blob/Unsupervised-Learning/UnsupervisedLearning_Project.ipynb)**
+## Featured projects
 
----
+### 
 
-### 🔹 2. Visa Approval Prediction Using Ensemble Models  
-## 🧪 Objective  
-Develop a predictive model to analyze factors influencing U.S. employment-based visa approval.
+### 1\. Ames Housing Price Prediction (New)
 
-### 🛠️ Tools & Technologies  
-Python (Pandas, Scikit-learn, Matplotlib)  
-Supervised Learning: Random Forest, Gradient Boosting  
-Jupyter Notebook / HTML Export
+**Objective:** Estimate residential property sale prices from characteristics including quality, area, age, and amenities in the Kaggle Ames Housing dataset.
 
-### 📈 Key Analysis  
-- Performed exploratory data analysis on visa applications (education, wages, geography).  
-- Engineered features and trained ensemble models (RF & GBM).  
-- Measured performance using accuracy and F1-score.  
-- Analyzed feature importances for decision insights.
+* **Approach:** Exploratory analysis, missing-value handling, categorical encoding, scaling, and machine learning pipelines.
+* **Models compared:** Lasso, Random Forest, Gradient Boosting, and XGBoost.
+* **Evaluation:** RMSE, MAE, R², and adjusted R²; visual comparison of actual and predicted prices.
+* **Result:** XGBoost performed best among the four models evaluated (**R² = 0.915, RMSE = $24,423, MAE = $15,676**).
+* **Business interpretation:** Demonstrates how structured data can support price estimation while highlighting the importance of error analysis before operational use.
+* **Future work:** Hyperparameter tuning, explainability, out-of-sample robustness, deployment, and monitoring.
 
-### 🧠 Results  
-Revealed education level, wage, and job experience as the top factors influencing approval probability.  
-**[View Project](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/main/Visa%20Approval%20Project%20Presentation.pdf)**
+**Project files (add these paths when uploading the project):**
 
+* [Source notebook](Ames-Housing-Price-Prediction/JA_kaggle_HousingProject.ipynb)
+* [Full analysis (PDF)](Ames-Housing-Price-Prediction/Housing_Prediction_Report.pdf)
+* [Executive presentation (PowerPoint)](Ames-Housing-Price-Prediction/Housing_Prediction_Presentation.pptx)
 
----
+**Source data:** [Kaggle House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques)
 
-### 🔹 3. E-News Landing Page A/B Testing – Business Statistics Project  
-## 🧪 Objective  
-To determine whether the new landing page leads to a statistically significant increase in newsletter subscriptions compared to the old version.
+### 
 
-### 🛠️ Tools & Technologies  
-Python (Pandas, Matplotlib, Scipy)
-Jupyter Notebook / HTML Export
-Statistical Testing: Z-test, Hypothesis Testing, Confidence Intervals
+### 2\. Stock Market Segmentation
 
-### 📈 Key Analysis  
-- Performed data cleaning and summary statistics
-- Conducted a two-proportion z-test on control vs. treatment groups
-- Computed confidence intervals to assess effect size
-- Visualized key metrics for interoperability
-### 🧠 Results  
-P-value = 0.19 → No statistically significant difference observed between the old and new landing page designs.
-**[View Project](https://github.com/sp3jossy/Business-Statistics/blob/main/ENews-Business%20Statistics%20Presentation.pptx)**
+**Objective:** Cluster stocks based on financial indicators to explore differences in growth and volatility profiles.
 
----
+* **Methods:** Feature normalization, dimensionality reduction, K-Means, hierarchical clustering, and cluster visualization.
+* **Reported result:** ARI = 0.745; NMI = 0.659.
+* [View project](https://github.com/sp3jossy/Data-Science/blob/Unsupervised-Learning/UnsupervisedLearning_Project.ipynb)
 
-### 🔹 4. Smartphone ReCell Price Prediction (Regression Analysis)  
-## 🧪 Objective  
-Predict used smartphone prices to assist in determining optimal resale values.
+### 
 
-### 🛠️ Tools & Technologies  
-Python (Pandas, Statsmodels, Seaborn)  
-OLS Regression, Feature Engineering  
-Jupyter Notebook / HTML Export
+### 3\. Visa Approval Prediction
 
-### 📈 Key Analysis  
-- Cleaned and preprocessed smartphone resale datasets.  
-- Engineered variables and built an OLS regression model.  
-- Validated assumptions through diagnostic plots and statistical tests.  
-- Compared predicted prices against actual market values.
+**Objective:** Explore factors associated with U.S. employment-based visa application outcomes.
 
-### 🧠 Results  
-Built a pricing model with R² = 0.817, enabling data-driven resale strategies.  
-**[View Project](https://github.com/sp3jossy/Data-Science/blob/Supervised-Learning/SLF_ReCell_Project_FullCode.ipynb)**
+* **Methods:** Exploratory data analysis, feature engineering, Random Forest, Gradient Boosting, accuracy and F1-score evaluation.
+* **Reported finding:** Education, wage, and experience-related characteristics emerged as influential features in the analysis. Model predictions are analytical outputs, not determinations of applicant eligibility.
+* [View presentation (PDF)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/main/Visa%20Approval%20Project%20Presentation.pdf)
 
----
+### 
 
-###  🔹 5. INN Hotels (Supervised Learning - Classification) 
-## 🧪 Objective  
-Develop a predictive model to analyze data and find which factors have a high influence on booking cancellations and predict cancellations.
+### 4\. E-News Landing Page A/B Test
 
-### 🛠️ Tools & Technologies  
-Python (Pandas, Statsmodels, Seaborn)  
-EDA, OLS Regression, Feature Engineering (Data Preprocessing, Multicollinearity), Logistic Regression, Decision Tree, Pruning
-Jupyter Notebook / HTML Export
+**Objective:** Determine whether a redesigned landing page improved newsletter subscription rates.
 
-### 📈 Key Analysis
-- Performed feature selection by checking for and removing multicollinearity using VIF. (Features like `avg_price_per_room` and `days_since_start` were removed due to high VIF values).
-- Conducted iterative removal of features with high p-values (p > 0.05) to ensure statistical significance of all remaining variables in the model.
-- Fitted a Logistic Regression model to predict `booking_status`.
+* **Methods:** Data cleaning, two-proportion z-test, confidence intervals, and analysis of treatment and control groups.
+* **Reported result:** p = 0.19; insufficient evidence of a statistically significant conversion-rate difference at the 0.05 threshold.
+* [View project](https://github.com/sp3jossy/Business-Statistics/blob/main/ENews-Business%20Statistics%20Presentation.pptx)
 
-### 🧠 Results 
-For reducing both False Negatives and False Positives, the model can predict and correctly identify 77.7% of the potential booking cancellations.
-Identified key features influencing booking status with significant coefficients (p-values < 0.05) and R² ~ 0.2325.
-**[View Project](https://github.com/sp3jossy/Data-Science/blob/main/Project_SLC_DSBA_INNHotels_FullCode.ipynb)**
+### 
 
----
+### 5\. Smartphone ReCell Price Prediction
 
-## 🛠️ Tools & Technologies (Overall)
-Python (Pandas, Scikit-learn, Statsmodels, KMeans, XGB, Random Forest)  
-SQL | Snowflake | Power BI | Git | Jupyter | Power Platform
+**Objective:** Predict used smartphone resale prices to inform pricing decisions.
 
----
+* **Methods:** Data cleaning, feature engineering, ordinary least squares regression, statistical diagnostics.
+* **Reported result:** R² = 0.817.
+* [View project](https://github.com/sp3jossy/Data-Science/blob/Supervised-Learning/SLF_ReCell_Project_FullCode.ipynb)
 
-## 🔗 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/joseph-i-anyanwu-52080a1a3/)
-- [GitHub](https://github.com/sp3jossy)
+### 
 
----
+### 6\. INN Hotels Booking Cancellation Prediction
+
+**Objective:** Identify factors associated with hotel booking cancellations.
+
+* **Methods:** Feature selection, multicollinearity checks, logistic regression, and model evaluation.
+* **Reported result:** 77.7% classification performance as summarized in the existing portfolio.
+* [View notebook in this repository](Project_SLC_DSBA_INNHotels_FullCode.ipynb)
+
+## 
+
+## Skills demonstrated
+
+* **Predictive modeling:** Regression, classification, Random Forest, Gradient Boosting, XGBoost
+* **Statistics:** A/B testing, hypothesis testing, confidence intervals, model diagnostics
+* **Unsupervised learning:** K-Means, hierarchical clustering, feature normalization
+* **Data preparation and analysis:** Python, pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Seaborn
+* **Broader analytics background:** SQL, Power BI, semantic modeling, cloud analytics platforms
+* **Communication:** Business problem formulation, model comparisons, charts, and executive-oriented summaries
+
+## 
+
+## How to explore
+
+1. Select a project from the table above.
+2. Review the objective, methodology, and reported outcome.
+3. Open the notebook or report linked in that section. Where notebooks are available, results are presented as static outputs; reproducing them may require the source data and matching Python dependencies.
+
+## 
+
+## Connect
+
+* [GitHub](https://github.com/sp3jossy)
+* [LinkedIn](https://www.linkedin.com/in/joseph-i-anyanwu-52080a1a3/)
+
+\---
+
+*Project links and reported figures reflect the portfolio documents; verify external links and results before sharing. For the new Ames project, upload the three files at the indicated paths so the links become active.*
 
