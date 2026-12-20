@@ -15,7 +15,7 @@ I'm an analytics and data professional with experience across **Power BI, SQL, d
 |[Visa Approval Prediction](#3-visa-approval-prediction)|Which attributes relate to visa approval outcomes?|Random Forest, Gradient Boosting|Identified influential application features|
 |[E-News A/B Testing](#4-e-news-landing-page-ab-test)|Did a new landing page improve subscriptions?|Two-proportion z-test, confidence intervals|p = 0.19; no statistically significant difference observed|
 |[Smartphone ReCell Pricing](#5-smartphone-recell-price-prediction)|What predicts used-phone resale prices?|OLS regression, diagnostics|R² 0.817|
-|[INN Hotels Cancellation Prediction](#6-inn-hotels-booking-cancellation-prediction)|Which reservations are likely to be canceled?|Logistic regression, feature selection|77.7% reported classification performance|
+|[INN Hotels Project](#6-inn-hotels-booking-cancellation-prediction)|Which reservations are likely to be canceled?|Logistic regression, feature selection|77.7% reported classification performance|
 
 *Metrics above are quoted from the respective project write-ups, not standardized across datasets or tasks.*
 
@@ -36,7 +36,7 @@ I'm an analytics and data professional with experience across **Power BI, SQL, d
 * **Business interpretation:** Demonstrates how structured data can support price estimation while highlighting the importance of error analysis before operational use.
 * **Future work:** Hyperparameter tuning, explainability, out-of-sample robustness, deployment, and monitoring.
 
-**Project files (add these paths when uploading the project):**
+**Project files:**
 
 * [Source notebook](Ames-Housing-Price-Prediction/JA_kaggle_HousingProject.ipynb)
 * [Full analysis (PDF)](Ames-Housing-Price-Prediction/Housing_Prediction_Report.pdf)
@@ -62,6 +62,12 @@ I'm an analytics and data professional with experience across **Power BI, SQL, d
 
 * **Methods:** Exploratory data analysis, feature engineering, Random Forest, Gradient Boosting, accuracy and F1-score evaluation.
 * **Reported finding:** Education, wage, and experience-related characteristics emerged as influential features in the analysis. Model predictions are analytical outputs, not determinations of applicant eligibility.
+
+**Project files:**
+
+* [Source notebook](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/f039c86bd14c61e2ecff65af50716f408e995330/Ensemble_Visa_Approval_Project/Project_Full_Code_Notebook_EasyVisa.ipynb)
+* [Full analysis (PDF)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/f039c86bd14c61e2ecff65af50716f408e995330/Ensemble_Visa_Approval_Project/Visa%20Approval%20Project%20Presentation.pdf)
+* [Executive presentation (PowerPoint)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/f039c86bd14c61e2ecff65af50716f408e995330/Ensemble_Visa_Approval_Project/Visa%20Approval%20Project%20Presentation.pptx)
 * [View presentation (PDF)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/main/Visa%20Approval%20Project%20Presentation.pdf)
 
 ### 
@@ -104,6 +110,12 @@ I'm an analytics and data professional with experience across **Power BI, SQL, d
 * **Data preparation and analysis:** Python, pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Seaborn
 * **Broader analytics background:** SQL, Power BI, semantic modeling, cloud analytics platforms
 * **Communication:** Business problem formulation, model comparisons, charts, and executive-oriented summaries
+
+**Project files:**
+
+* [Source notebook](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/main/Inn%20Hotel%20Project/SLC_INNHotels__Project_FullCode.ipynb)
+* [Full analysis (PDF)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/cf3cbea6a6dc5725f937cdf4c0a8f88f7a4507a2/Inn%20Hotel%20Project/SLC_INNHotels_Project_FullCode.pdf)
+* [Executive presentation (PowerPoint)](https://github.com/sp3jossy/DS_Machine-Learning_Projects/blob/cf3cbea6a6dc5725f937cdf4c0a8f88f7a4507a2/Inn%20Hotel%20Project/INN%20Hotels%20Project%20PowerPoint.pptx)
 
 ## 
 
